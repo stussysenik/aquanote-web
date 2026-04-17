@@ -1,0 +1,41 @@
+---
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="AquaNote - Waterproof sticky notes engineered from first principles" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <a href="/" class="logo">Aqua<span>Note</span></a>
+        <nav>
+          <a href="#why">Why It Works</a>
+          <a href="#the-case">The Case</a>
+          <a href="#waitlist">Waitlist</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer>
+      <div class="container">
+        &copy; 2026 AquaNote. Patent pending.
+      </div>
+    </footer>
+  </body>
+</html>

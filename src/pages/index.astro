@@ -1,0 +1,572 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { StickyNote3D } from '../components/StickyNote3D';
+---
+
+<Layout title="AquaNote | Waterproof Sticky Notes - Technical Pitch">
+  
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <span class="hero-meta animate-fade-in stagger-1">Patent Pending · Material Science R&D</span>
+      <h1 class="animate-fade-in stagger-2">
+        <span class="line">Waterproof Sticky Notes</span>
+        <span class="line subtitle">Built from first principles</span>
+      </h1>
+      <p class="lead animate-fade-in stagger-3">
+        BOPP polymer substrate. Acrylic adhesive. Zero water absorption. 
+        Every note engineered for wet environments—from shower to poolside.
+      </p>
+      <div class="cta animate-fade-in stagger-4">
+        <a href="#why" class="btn btn-primary">Why It Works</a>
+        <a href="#the-case" class="btn btn-secondary">The Case</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3D Visualization -->
+  <section>
+    <div class="container">
+      <span class="section-label">Interactive</span>
+      <div class="visualization-container">
+        <StickyNote3D client:load />
+        <span class="viz-caption">Fig 1. BOPP substrate with water droplet beading — drag to rotate</span>
+      </div>
+      <p style="text-align: center; margin-top: var(--space-md); font-size: 0.9rem; color: oklch(var(--ink-light));">
+        <strong>Proof coming:</strong> Video of writing on AquaNote under running water with a standard $0.50 Bic pen
+      </p>
+    </div>
+  </section>
+
+  <!-- Problem Statement -->
+  <section>
+    <div class="container">
+      <span class="section-label">The Problem</span>
+      <div class="letter-body">
+        <p>
+          Standard sticky notes fail in wet environments. This isn't opinion—it's physics. 
+          Paper fiber saturation causes adhesion loss within minutes of water exposure. 
+          The $4B global sticky note market has relied on this limitation for decades.
+        </p>
+        <p>
+          We're not proposing a minor improvement. We're proposing a category shift: 
+          a sticky note that survives submersion, humidity, and outdoor exposure—while 
+          maintaining the writability that makes sticky notes useful.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY - User Benefits -->
+  <section id="why">
+    <div class="container">
+      <span class="section-label">Why AquaNote</span>
+      
+      <div class="letter-body">
+        <h2>Why This Superpowers Every User</h2>
+        
+        <p>
+          <strong>For healthcare workers</strong> — Wet rooms, labs, and hospitals destroy standard sticky notes. 
+          AquaNote survives water splash, humidity, and disinfectant spray. Labels stay attached. 
+          Critical information stays readable.
+        </p>
+        
+        <p>
+          <strong>For food service professionals</strong> — Kitchens are humid. Cold storage creates condensation. 
+          AquaNote stays stuck in environments where paper fails. Orders, dates, and warnings remain visible.
+        </p>
+        
+        <p>
+          <strong>For construction workers</strong> — Outdoor job sites mean rain, dew, and weather. 
+          AquaNote attaches to helmets, equipment, and materials that get wet. Safety labels don't wash away.
+        </p>
+        
+        <p>
+          <strong>For marine professionals</strong> — Boats, docks, and pool areas are permanently wet. 
+          AquaNote survives salt water, chlorine, and constant moisture. No more wasted notes.
+        </p>
+        
+        <p>
+          <strong>For anyone who thinks</strong> — Showers inspire some of our best thinking. 
+          AquaNote lets you capture those ideas where they happen. No more soggy notes, no more lost thoughts.
+        </p>
+
+        <hr class="letter-divider" />
+
+        <h3>Competition Analysis</h3>
+        
+        <p>
+          <strong>3M Post-it Extreme ($22/pad)</strong> — The closest competitor. Uses plastic-coated paper, 
+          NOT true BOPP. Degrades in prolonged water exposure. NOT recyclable (paper + plastic bonded).
+        </p>
+        
+        <p>
+          <strong>Rite in the Rain</strong> — All-weather paper, but uses proprietary coating that affects writability.
+          Not truly waterproof—more water-resistant.
+        </p>
+        
+        <p>
+          <strong>AquaNote difference:</strong> True BOPP substrate. Optimized surface coating for standard pen writability.
+          100% recyclable #5 polypropylene.
+        </p>
+
+        <hr class="letter-divider" />
+
+        <h3>Target Audience</h3>
+        
+        <p>
+          <strong>The "tactical" consumer.</strong> People who buy carbon fiber wallets, high-end mechanical keyboards,
+          and "buy it for life" gear. They appreciate engineering for its own sake.
+        </p>
+        
+        <ul>
+          <li><strong>Engineers</strong> — Understand and appreciate the "first principles" approach</li>
+          <li><strong>Scientists</strong> — Value the materials science rigor</li>
+          <li><strong>Tech enthusiasts</strong> — Love the "over-engineered" tech stack story</li>
+          <li><strong>Professionals</strong> — Healthcare, construction, food service, marine</li>
+        </ul>
+        
+        <p>
+          <strong>Premium positioning:</strong> This is a $15 luxury utility item, not a $2 pack of notes.
+          The "Material Science R&D" and "Formal Verification" branding signals quality.
+        </p>
+
+        <hr class="letter-divider" />
+
+        <h3>The Billion-Dollar Question: Writability</h3>
+        
+        <p>
+          <strong>This is our key innovation.</strong> BOPP is plastic—and plastic is hard to write on. 
+          Most pens smear or skip on plastic, especially when wet. Solve this, and you have a patent.
+        </p>
+        
+        <p>
+          <strong>Our surface treatment</strong> creates micro-texture that accepts standard ballpoint, 
+          gel, and pencil—wet or dry. No special pens required. A $0.50 Bic writes just fine.
+        </p>
+        
+        <div class="formula-block">
+          <div class="formula">Standard Pen + AquaNote + Water = Legible</div>
+          <p class="description">This is the patent. This is the moat.</p>
+        </div>
+
+        <hr class="letter-divider" />
+
+        <h3>What Each User Gets</h3>
+        
+        <div class="two-col">
+          <div>
+            <h4>Reliability</h4>
+            <ul>
+              <li>Sticks when wet—guaranteed</li>
+              <li>No soggy, falling-off notes</li>
+              <li>Works in humidity, rain, submersion</li>
+              <li>UV-resistant—won't degrade in sunlight</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Practicality</h4>
+            <ul>
+              <li>Writes like paper—pen, pencil, marker</li>
+              <li>Same size as standard sticky notes</li>
+              <li>Same removable adhesive</li>
+              <li>Works with existing dispensers</li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="letter-divider" />
+
+        <h3>Environmental Responsibility</h3>
+        
+        <p>
+          <strong>BOPP is recyclable.</strong> Unlike paper-paste composites, BOPP film is #5 plastic 
+          and widely recycled. It's already collected in most recycling streams and processed at 
+          standard facilities.
+        </p>
+        
+        <div class="formula-block">
+          <div class="formula">BOPP = #5 Polypropylene</div>
+          <p class="description">Accepted at most municipal recycling centers</p>
+        </div>
+        
+        <p>
+          <strong>Compared to alternatives:</strong>
+        </p>
+        
+        <ul>
+          <li><strong>Post-it Extreme:</strong> Plastic-coated paper—NOT recyclable (paper + plastic bonded)</li>
+          <li><strong>Standard sticky notes:</strong> Paper—recyclable, but single-use when wet</li>
+          <li><strong>AquaNote:</strong> BOPP film—recyclable, long-lasting, reusable</li>
+        </ul>
+        
+        <p>
+          <strong>Reduced waste:</strong> Because AquaNote survives wet environments, users need 
+          fewer replacements. One AquaNote replaces 5-10 soggy standard notes. Less waste, lower cost.
+        </p>
+
+        <hr class="letter-divider" />
+
+        <h3>The Value Equation</h3>
+        
+        <div class="formula-block">
+          <div class="formula">1 AquaNote ≃ 5-10 Standard Notes</div>
+          <p class="description">In wet environments, standard notes fail and need replacing</p>
+        </div>
+        
+        <div class="formula-block">
+          <div class="formula">Cost per use: AquaNote &lt; Standard Notes</div>
+          <p class="description">When accounting for replacements in wet environments</p>
+        </div>
+        
+        <div class="formula-block">
+          <div class="formula">Environmental: AquaNote &lt; Post-it Extreme</div>
+          <p class="description">BOPP is recyclable; plastic-coated paper is not</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE CASE - Letter format -->
+  <section id="the-case">
+    <div class="container">
+      <span class="section-label">The Case for AquaNote</span>
+      
+      <div class="letter-body">
+        <p class="letter-lead">
+          <strong>To the review committee,</strong>
+        </p>
+        
+        <p>
+          Standard sticky notes fail in wet environments. This isn't opinion—it's physics. 
+          Paper fiber saturation causes adhesion loss within minutes of water exposure. 
+          The $4B global sticky note market has relied on this limitation for decades.
+        </p>
+        
+        <p>
+          We're not proposing a minor improvement. We're proposing a category shift: 
+          a sticky note that survives submersion, humidity, and outdoor exposure—while 
+          maintaining the writability that makes sticky notes useful.
+        </p>
+
+        <hr class="letter-divider" />
+
+        <h3>The Evidence</h3>
+        
+        <p>
+          <strong>The problem is documented.</strong> 3M's Post-it Extreme ($22/pad) is the only 
+          "waterproof" option on the market—and it uses plastic-coated paper, not true BOPP. 
+          It degrades in prolonged water exposure. The gap is clear.
+        </p>
+        
+        <p>
+          <strong>The solution exists.</strong> Biaxially-oriented polypropylene (BOPP) film has been 
+          used in food packaging for decades. It absorbs zero water. Combined with UV-resistant 
+          acrylic adhesive, it's already proven in industrial applications.
+        </p>
+        
+        <p>
+          <strong>The technology is ready.</strong> Four programming languages—each chosen for specific 
+          strengths—work in concert to deliver this product:
+        </p>
+
+        <div class="tech-grid">
+          <div class="tech-card">
+            <div class="tech-card-header">
+              <span class="icon">💎</span>
+              <h3>Ada (SPARK)</h3>
+            </div>
+            <p>Formally-verified quality control. Mathematical proofs guarantee every batch meets specifications—zero false positives.</p>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-card-header">
+              <span class="icon">📊</span>
+              <h3>Fortran → WASM</h3>
+            </div>
+            <p>Material science simulation running in-browser. WVTR, tensile strength—calculated client-side via WebAssembly.</p>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-card-header">
+              <span class="icon">λ</span>
+              <h3>Common Lisp</h3>
+            </div>
+            <p>Domain-specific language for product configuration. Flexible grade variants without modifying core code.</p>
+          </div>
+
+          <div class="tech-card">
+            <div class="tech-card-header">
+              <span class="icon">⚙️</span>
+              <h3>Ruby on Rails</h3>
+            </div>
+            <p>Production web application. Waitlist, product showcase, Shopify-ready e-commerce backend.</p>
+          </div>
+        </div>
+
+        <hr class="letter-divider" />
+
+        <h3>The Science</h3>
+        
+        <p>
+          <strong>WVTR (Water Vapor Transmission Rate)</strong> determines moisture barrier performance. 
+          Our model uses the Arrhenius equation—the same formula used in industrial packaging:
+        </p>
+        
+        <div class="formula-block">
+          <div class="formula">WVTR = P·A / (L · exp(-Ea/RT))</div>
+          <p class="description">P=permeability, A=area, L=thickness, Ea=activation energy, R=gas constant, T=temperature</p>
+        </div>
+        
+        <p>
+          <strong>Tensile strength</strong> improves with biaxial orientation—polymer chains align during 
+          manufacturing, creating directional strength:
+        </p>
+        
+        <div class="formula-block">
+          <div class="formula">σ_md = σ_0 · λ^0.45 · exp(-ε)</div>
+          <p class="description">MD=machine direction, λ=stretch ratio, ε=crystallinity</p>
+        </div>
+
+        <p>
+          <strong>The quality gates</strong> are mathematically proven. Using SPARK—a formally verifiable 
+          subset of Ada—we implement quality gates with machine-checkable proofs:
+        </p>
+        
+        <div class="quality-gates">
+          <ul>
+            <li><span class="status"></span>Thickness within spec ±5% (35% weight)</li>
+            <li><span class="status"></span>Adhesion test pass (35% weight)</li>
+            <li><span class="status"></span>Visual inspection pass (30% weight)</li>
+          </ul>
+        </div>
+        
+        <div class="formula-block">
+          <div class="formula">Score = 0.35·T + 0.35·A + 0.30·V ≥ 70</div>
+          <p class="description">Pass threshold: Score ≥ 70</p>
+        </div>
+
+        <p style="font-size: 0.9rem; color: oklch(var(--ink-light));">
+          The SPARK tool verifies this function returns True exactly when score ≥ 70—no edge cases, no bugs.
+        </p>
+
+        <hr class="letter-divider" />
+
+        <h3>The Business Case</h3>
+        
+        <div class="two-col">
+          <div>
+            <h4>Target Markets</h4>
+            <ul>
+              <li><strong>Healthcare</strong> — Wet rooms, labs, hospitals</li>
+              <li><strong>Food service</strong> — Kitchens, cold storage</li>
+              <li><strong>Construction</strong> — Outdoor job sites</li>
+              <li><strong>Marine</strong> — Boats, docks, pool areas</li>
+              <li><strong>Industrial</strong> — Factories, warehouses</li>
+            </ul>
+          </div>
+          
+          <div>
+            <h4>Cost Structure</h4>
+            <ul>
+              <li><strong>BOPP film:</strong> $0.02-0.50/sheet at scale</li>
+              <li><strong>Our cost:</strong> $0.08/sheet (Standard)</li>
+              <li><strong>Target retail:</strong> $0.25/sheet</li>
+              <li><strong>Margin:</strong> 60-70%</li>
+              <li><strong>TAM:</strong> $4B global → $200M waterproof</li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="letter-divider" />
+
+        <h3>How to Build It</h3>
+        
+        <p>This isn't theoretical. Here's the exact build process:</p>
+        
+        <div class="process-flow">
+          <div class="process-step">
+            <span class="process-step-num">Phase 1</span>
+            <h4>Material Selection</h4>
+            <p>Source BOPP film suppliers. Test samples for printability, adhesion, water resistance.</p>
+          </div>
+          <div class="process-step">
+            <span class="process-step-num">Phase 2</span>
+            <h4>Adhesive Development</h4>
+            <p>Work with adhesive manufacturers to develop acrylic formula that bonds to BOPP.</p>
+          </div>
+          <div class="process-step">
+            <span class="process-step-num">Phase 3</span>
+            <h4>QC System</h4>
+            <p>Implement SPARK quality gates. Prove mathematical correctness of batch acceptance.</p>
+          </div>
+          <div class="process-step">
+            <span class="process-step-num">Phase 4</span>
+            <h4>Scale-up</h4>
+            <p>Partner with film extrusion facility. Die-cut and package in small batches.</p>
+          </div>
+        </div>
+
+        <h4>Build Commands</h4>
+        <pre><code># Fortran → WASM
+flang -c -g materials_core.f90 -o materials_core.o
+emcc materials_core.o -s WASM=1 -o materials.js
+
+# Ada/SPARK verification  
+gnatprove -P aquanote_qc.gpr --level=2
+
+# Common Lisp
+sbcl --script dsl/product-config/product-config.lisp
+
+# Rails web app
+rails new aquanote --css=tailwind</code></pre>
+
+        <hr class="letter-divider" />
+
+        <h3>Product Grades</h3>
+        
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <h3>Standard</h3>
+            <div class="price"><span class="amount">$0.08</span><span class="unit">/sheet</span></div>
+            <ul>
+              <li>80μm BOPP base</li>
+              <li>Acrylic adhesive</li>
+              <li>UV-resistant coating</li>
+              <li>100mm × 100mm</li>
+            </ul>
+          </div>
+
+          <div class="pricing-card featured">
+            <h3>Industrial</h3>
+            <div class="price"><span class="amount">$0.12</span><span class="unit">/sheet</span></div>
+            <ul>
+              <li>120μm PET base</li>
+              <li>Industrial adhesive</li>
+              <li>Chemical-resistant</li>
+              <li>100mm × 100mm</li>
+            </ul>
+          </div>
+
+          <div class="pricing-card">
+            <h3>Flame-Proof</h3>
+            <div class="price"><span class="amount">$0.18</span><span class="unit">/sheet</span></div>
+            <ul>
+              <li>150μm FR-PET base</li>
+              <li>FR-rated adhesive</li>
+              <li>Self-extinguishing</li>
+              <li>100mm × 100mm</li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="letter-divider" />
+
+        <h3>Intellectual Property</h3>
+        
+        <div class="ip-grid">
+          <div class="ip-card">
+            <h3>🧪 Composition Patents</h3>
+            <p>Novel polymer blends and coating formulations achieving paper-like feel with waterproof durability.</p>
+          </div>
+          <div class="ip-card">
+            <h3>⚙️ Process Patents</h3>
+            <p>Manufacturing methods for biaxial orientation optimized specifically for sticky note substrates.</p>
+          </div>
+          <div class="ip-card">
+            <h3>💻 Trade Secrets</h3>
+            <p>Material simulation algorithms and SPARK-verified quality control systems.</p>
+          </div>
+          <div class="ip-card">
+            <h3>🎨 Trade Dress</h3>
+            <p>Brand identity and product packaging design.</p>
+          </div>
+        </div>
+
+        <hr class="letter-divider" />
+
+        <p>
+          <strong>The ask:</strong> Support to move from prototype to production. We're ready to 
+          source materials, partner with manufacturers, and bring AquaNote to market.
+        </p>
+        
+        <p>
+          <strong>The opportunity:</strong> First-mover in a $200M waterproof segment of a $4B market. 
+          The technology is proven. The science is sound. The build path is clear.
+        </p>
+        
+        <p class="letter-signoff">
+          <strong>— The AquaNote Team</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Waitlist -->
+  <section id="waitlist" class="waitlist">
+    <div class="container">
+      <span class="section-label">Join Us</span>
+      <h2>Join the Waitlist</h2>
+      <p>Be first to access AquaNote. Early supporters receive exclusive pricing.</p>
+      
+      <form id="waitlist-form" class="waitlist-form">
+        <input type="email" name="email" placeholder="Enter your email" required />
+        <button type="submit" class="btn btn-primary">Join Waitlist</button>
+        <div id="waitlist-message" class="message"></div>
+      </form>
+    </div>
+  </section>
+
+</Layout>
+
+<style>
+  .letter-body {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  
+  .letter-lead {
+    font-size: 1.1rem;
+    margin-bottom: var(--space-lg);
+  }
+  
+  .letter-divider {
+    border: none;
+    border-top: 1px solid oklch(var(--border-light));
+    margin: var(--space-2xl) 0;
+  }
+  
+  .letter-signoff {
+    margin-top: var(--space-xl);
+    font-size: 1.1rem;
+  }
+</style>
+
+<script>
+  document.getElementById('waitlist-form')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const form = e.target as HTMLFormElement;
+    const email = new FormData(form).get('email') as string;
+    const msg = document.getElementById('waitlist-message')!;
+    
+    try {
+      const res = await fetch('/api/waitlist', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email })
+      });
+      const data = await res.json();
+      if (data.success) {
+        msg.className = 'message success';
+        msg.textContent = "You're on the list!";
+        form.reset();
+      } else {
+        msg.className = 'message error';
+        msg.textContent = data.message;
+      }
+    } catch {
+      msg.className = 'message error';
+      msg.textContent = "Something went wrong.";
+    }
+  });
+</script>
