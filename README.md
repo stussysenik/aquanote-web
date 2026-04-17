@@ -1,43 +1,69 @@
-# Astro Starter Kit: Minimal
+# AquaNote Technical Pitch Site
 
-```sh
-npm create astro@latest -- --template minimal
+Astro-based technical pitch site for AquaNote waterproof sticky notes.
+
+## Quick Start
+
+```bash
+cd aquanote-web
+npm install
+npm run dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Visit http://localhost:4321
 
-## 🚀 Project Structure
+## Commands
 
-Inside of your Astro project, you'll see the following folders and files:
+| Command | Description |
+|---------|-------------|
+| `npm run dev` | Start dev server with HMR |
+| `npm run build` | Production build |
+| `npm run preview` | Preview production build |
 
-```text
-/
-├── public/
+## Tech Stack
+
+- **Astro 6** — Static site generation with islands architecture
+- **React 19** — Interactive components (3D viz, forms)
+- **Three.js** — 3D sticky note visualization
+- **OKLCH colors** — Perceptually uniform color palette
+
+## Project Structure
+
+```
+aquanote-web/
 ├── src/
-│   └── pages/
-│       └── index.astro
+│   ├── components/
+│   │   ├── StickyNote3D.tsx    # Three.js 3D demo
+│   │   ├── MaterialViewer.tsx  # Canvas polymer viz
+│   │   ├── FormulaRenderer.tsx # LaTeX formulas
+│   │   └── ProcessDiagram.tsx  # Manufacturing flow
+│   ├── layouts/
+│   │   └── Layout.astro        # Base layout
+│   ├── pages/
+│   │   ├── index.astro         # Main pitch page
+│   │   └── api/waitlist.ts    # Waitlist API endpoint
+│   └── styles/
+│       └── global.css          # Design system
+├── astro.config.mjs
 └── package.json
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Design System
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+- **Fonts:** Clash Display (headings), DM Sans (body), JetBrains Mono (code)
+- **Colors:** OKLCH-based palette, minimal light theme
+- **Container:** 900px max-width, 4pt spacing scale
 
-Any static assets, like images, can be placed in the `public/` directory.
+## Deployment
 
-## 🧞 Commands
+**Live:** https://aquanote-26finrczh-senik.vercel.app
 
-All commands are run from the root of the project, from a terminal:
+Auto-deploys on push to main branch. Private GitHub repo connected.
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+## Related Projects
 
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Root repo contains:
+- `/app/` — Ruby on Rails main app (waitlist, e-commerce)
+- `/lib/materials-simulation/` — Fortran material simulation
+- `/systems/quality-control/` — Ada/SPARK QC system
+- `/dsl/product-config/` — Common Lisp product DSL
